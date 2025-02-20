@@ -1,6 +1,3 @@
-# Cookit
-Recipe sharing web app
-
 # Main features
 
 ## Account management
